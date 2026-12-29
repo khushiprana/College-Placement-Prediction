@@ -132,7 +132,7 @@ The application will open in your browser.
 
 ## Live Application
 
-[Click here to access the College Placement Prediction System](YOUR_STREAMLIT_APP_URL)
+[Click here to access the College Placement Prediction System](https://college-placement-prediction-system.streamlit.app/)
 
 ## Future Improvements
 
